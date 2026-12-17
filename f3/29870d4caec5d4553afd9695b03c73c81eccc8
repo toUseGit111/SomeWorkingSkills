@@ -1,0 +1,54 @@
+README.md
+  cbc3bdf19e0f449b 1-29
+doc-reviewer/SKILL.md
+  cbc3bdf19e0f449b 1-94
+doc-reviewer/references/baseline.md
+  cbc3bdf19e0f449b 1-46
+doc-reviewer/references/checklist-api.md
+  cbc3bdf19e0f449b 1-39
+doc-reviewer/references/checklist-design.md
+  cbc3bdf19e0f449b 1-48
+doc-reviewer/references/checklist-requirement.md
+  cbc3bdf19e0f449b 1-46
+doc-reviewer/references/checklist-test.md
+  cbc3bdf19e0f449b 1-31
+doc-reviewer/references/examples.md
+  cbc3bdf19e0f449b 1-48
+doc-reviewer/references/iteration.md
+  cbc3bdf19e0f449b 1-79
+doc-reviewer/references/scoring.md
+  cbc3bdf19e0f449b 1-124
+doc-reviewer/references/standard-design.md
+  cbc3bdf19e0f449b 1-30
+doc-reviewer/references/standard-requirement.md
+  cbc3bdf19e0f449b 1-85
+doc-reviewer/references/standard-test.md
+  cbc3bdf19e0f449b 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.6",
+  "base_commit_sha": "f329870d4caec5d4553afd9695b03c73c81eccc8",
+  "prompts": {
+    "cbc3bdf19e0f449b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6e49e256-7ced-4b18-a17c-98b7098da5ec",
+        "model": "glm-5.4"
+      },
+      "human_author": "toUseGit111 <118949611+toUseGit111@users.noreply.github.com>",
+      "messages": [],
+      "total_additions": 731,
+      "total_deletions": 3,
+      "accepted_lines": 729,
+      "overriden_lines": 0,
+      "token_usage": {
+        "input_tokens": 230381,
+        "output_tokens": 78843,
+        "cache_read_tokens": 3644416,
+        "cache_creation_tokens": 0,
+        "total_cost": null
+      }
+    }
+  }
+}
